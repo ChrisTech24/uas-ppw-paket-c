@@ -17,17 +17,25 @@
 
     <form method="POST" action="{{ route('login.store') }}">
         @csrf
-        <label for="email">Email</label>
-        <input id="email" type="email" name="email" value="{{ old('email') }}" required autofocus>
+        <p>
+            <label for="email">Email</label><br>
+            <input id="email" type="email" name="email" value="{{ old('email') }}" required autofocus>
+        </p>
 
-        <label for="password">Password</label>
-        <input id="password" type="password" name="password" required>
+        <p>
+            <label for="password">Password</label><br>
+            <input id="password" type="password" name="password" required>
+        </p>
 
-        <label>
-            <input type="checkbox" name="remember" value="1"> Ingat saya
-        </label>
+        <p>
+            <label>
+                <input type="checkbox" name="remember" value="1"> Ingat saya
+            </label>
+        </p>
 
-        <button type="submit">Masuk</button>
+        <p>
+            <button type="submit">Masuk</button>
+        </p>
     </form>
 </body>
 </html>
